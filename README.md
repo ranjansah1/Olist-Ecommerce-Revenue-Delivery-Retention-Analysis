@@ -29,7 +29,7 @@ An end-to-end commercial analytics case study on **99,441 real e-commerce orders
 ![Customer Retention](images/03_customer_retention_rfm.png)
 
 ### 4. Monthly Cohort Retention Heatmap (Python)
-![Cohort Retention](images/cohort_retention_heatmap.png)
+![Cohort Retention](images/04_cohort_retention_heatmap.png)
 
 ## Strategic Business Recommendations
 1. **Fix Regional 3PL Logistics:** Onboard alternate courier partners in high-delay/high-volume states (**RJ, BA, MA**) and enforce seller dispatch SLAs to cut the 8.11% late delivery rate.
