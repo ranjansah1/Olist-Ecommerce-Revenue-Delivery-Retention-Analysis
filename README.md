@@ -26,7 +26,7 @@ An end-to-end commercial analytics case study on **99,441 real e-commerce orders
 ![Delivery Operations](images/02_delivery_operations.png)
 
 ### 3. Customer Retention & RFM Segmentation
-![Customer Retention](images/03_customer_retention__rfm.png)
+![Customer Retention](images/03_customer_retention_rfm.png)
 
 ### 4. Monthly Cohort Retention Heatmap (Python)
 ![Cohort Retention](images/04_cohort_retention_heatmap.png)
